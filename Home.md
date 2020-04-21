@@ -1,7 +1,7 @@
 ## What is a rhodonea?
 A rhodonea is a type of closed curve that resembles a flower, these curves were first studied by Guido Grandi, an Italian mathematician who also named them this way back in the 18th century. They can be described in polar coordinates with the equation r = cos(kθ), being k a constant that defines the shape of it.
 
-##How can I install it?
+## How can I install it?
 This project only consists of a python3 file, therefore there's no installation required, but check in order to see if your machine has the required modules installed. For a step-by-step guide check the [readme](https://MiguelSanchezP/Rhodoneas/blob/master/README.md).
 
 ## What is the aim of the file?
