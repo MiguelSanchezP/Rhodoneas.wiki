@@ -2,7 +2,7 @@
 A rhodonea is a type of closed curve that resembles a flower, these curves were first studied by Guido Grandi, an Italian mathematician who also named them this way back in the 18th century. They can be described in polar coordinates with the equation r = cos(kθ), being k a constant that defines the shape of it.
 
 ## How can I install it?
-This project only consists of a python3 file, therefore there's no installation required, but check in order to see if your machine has the required modules installed. For a step-by-step guide check the [readme](https://MiguelSanchezP/Rhodoneas/blob/master/README.md).
+This project only consists of a python3 file, therefore there's no installation required, but check in order to see if your machine has the required modules installed. For a step-by-step guide check the [readme](https://github.com/MiguelSanchezP/Rhodoneas/blob/master/README.md).
 
 ## What is the aim of the file?
 The file mainly aims to plot a rhodonea after the user has specified the k, and does that through Cartesian coordinates and making use of the minimum angle possible, as shown in the [.pdf](https://github.com/MiguelSanchezP/Rhodoneas/blob/master/Angle%20to%20close%20a%20rhodonea%20curve.pdf) that contains the proof for the different scenarios that may be encountered. 
